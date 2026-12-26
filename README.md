@@ -4,12 +4,12 @@
 
 # Cardboard
 
-A huge iOS customization toolbox for iPhones.
+## A huge iOS customization toolbox for iPhones.
 
-**Supported versions:** iOS 18.0–27.3.1
+### Supported versions: iOS 18.0–27.3.1
 
 > [!WARNING]
-> Back up your device before using Cardboard. Use at your own risk.
+> Back up your device before using Cardboard, use at your own risk!!
 
 ## Compatibility
 
