@@ -1,0 +1,46 @@
+name: Build IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+
+      - name: Build
+        run: |
+          set -e
+          xcodebuild -project Cardboard.xcodeproj \
+            -scheme Cardboard \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            clean build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_ENTITLEMENTS=""
+
+      - name: Package IPA
+        run: |
+          set -e
+          APP_PATH=$(find build/DerivedData -name "Cardboard.app" -type d | head -1)
+          echo "APP_PATH=$APP_PATH"
+          mkdir -p Payload
+          cp -r "$APP_PATH" Payload/Cardboard.app
+          zip -9vr Cardboard.ipa Payload
+          rm -rf Payload
+          ls -la Cardboard.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cardboard-ipa
+          path: Cardboard.ipa
