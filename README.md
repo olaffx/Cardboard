@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://raw.githubusercontent.com/olaffx/Cardboard/main/PreviewIcon.png" width="100" alt="Cardboard Preview">
+</p>
+
 # Cardboard
 
 A huge iOS customization toolbox for iPhones.
