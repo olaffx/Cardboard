@@ -61,3 +61,5 @@ Use an Apple ID or a certificate that supports App Groups when sideloading.
 - [lostfnm](https://github.com/lostfnm) – blobswap discovery
 - [neonmodder123](https://github.com/neonmodder123) – WebView respring
 - [Erosion](https://github.com/jailbreakdotparty/Erosion)
+
+Star the repo if you want <3
