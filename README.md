@@ -1,6 +1,6 @@
 # Cardboard
 
-An iOS customization toolbox powered by [worse_query](https://github.com/forcequitOS/worse_query) and [blobswap](https://github.com/rooootdev/blobswap).
+An huge iOS customization toolbox for iPhones.
 
 **Supported versions:** iOS 18.0–27.3.1
 
@@ -17,6 +17,19 @@ An iOS customization toolbox powered by [worse_query](https://github.com/forcequ
 | 27.3–27.3.1 | ❌ | ✅ | ✅ |
 
 Only listed versions are supported.
+
+## Features
+
+- **Theming:** Wallpapers, dialer themes, Liquid Glass tweaks, custom resolution.
+- **System Tweaks:** 30+ preferences, MobileGestalt editor, config tweaks, device spoofing.
+- **Backups:** Snapshots, tweak profiles, import/export, tweak diff.
+- **File Tools:** File manager, hashes, hex dumps, permissions, symlinks, duplicate finder.
+- **Diagnostics:** Device info, crash reports, battery, thermal, disk usage, exploit status.
+- **Exploit Tools:** worse_query, blobswap, hotd0g, Splork.
+- **Repositories:** PureKFD repo browser and tweak installer. **(most tweaks don't work yet)**
+- **Utilities:** Cache cleaner, largest files, directory tree, folder tools.
+- **Quality of Life:** Auto-apply, auto-respring, recovery, haptics, sounds.
+- **Customization:** Classic UI, custom icon, onboarding, quick settings.
 
 ## FAQ
 
