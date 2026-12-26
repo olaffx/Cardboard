@@ -1,6 +1,6 @@
 # Cardboard
 
-An huge iOS customization toolbox for iPhones.
+A huge iOS customization toolbox for iPhones.
 
 **Supported versions:** iOS 18.0–27.3.1
 
