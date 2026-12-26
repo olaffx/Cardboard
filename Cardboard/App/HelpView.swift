@@ -26,7 +26,6 @@ struct HelpView: View {
                 }
 
                 Section {
-                    Link("Discord", destination: URL(string: "https://jailbreak.party/discord")!)
                     Link("jailbreak.party", destination: URL(string: "https://jailbreak.party")!)
                     Link("Wallpapers & Themes", destination: URL(string: "https://cowabun.ga/wallpapers")!)
                 } header: {

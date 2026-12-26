@@ -25,7 +25,7 @@ struct ContentView: View {
                 } header: {
                     HeaderLabel("Logs", symbol: "apple.terminal")
                 } footer: {
-                    Text("Active exploit: \(preferredExploit()). Made with love by bearbeing.\nJoin our [Discord!](https://jailbreak.party/discord)")
+                    Text("Active exploit: \(preferredExploit()). Made with love by bearbeing.")
                 }
                 
                 Section {
