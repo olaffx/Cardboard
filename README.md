@@ -60,7 +60,7 @@ Use an Apple ID or a certificate that supports App Groups when sideloading.
 
 ## Credits
 
-- [lunginspector](https://github.com/lunginspector) – Main developer
+- [lunginspector](https://github.com/lunginspector) – Main Erosion developer
 - [forcequit](https://github.com/forcequitOS) – worse_query
 - [0xjohnny](https://github.com/0xjohnnydev) – worse_query
 - [Skadz](https://github.com/skadz108) – Exploit implementation and backend
