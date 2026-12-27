@@ -9,9 +9,6 @@
 > [!WARNING]
 > Back up your device before using Cardboard, use at your own risk!!
 
-[![GitHub stars](https://img.shields.io/github/stars/olaffx/Cardboard?style=for-the-badge&color=yellow)](https://github.com/olaffx/Cardboard/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/olaffx/Cardboard?style=for-the-badge)](https://github.com/olaffx/Cardboard/forks)
-[![GitHub issues](https://img.shields.io/github/issues/olaffx/Cardboard?style=for-the-badge&color=red)](https://github.com/olaffx/Cardboard/issues)
 [![Minimum iOS](https://img.shields.io/badge/iOS-18.0%2B-purple?style=for-the-badge)](https://github.com/olaffx/Cardboard)
 
 ## Compatibility
